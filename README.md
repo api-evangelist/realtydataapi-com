@@ -64,23 +64,123 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-RealtyDataAPI — Zillow & Redfin Real Estate Property MCP. Zero-signup x402 U is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
+RealtyData provides a real‑estate data API covering US and Canada MLS listings, automated valuation models (AVM), rent and cap‑rate estimates. The service offers JSON endpoints for property search, valuation, and market analytics, with tiered pricing from free credits to pay‑as‑you‑go rates. It emphasizes quick onboarding, requiring only an API key, and includes comprehensive documentation, status monitoring, and privacy compliance. The platform targets developers, analysts, and businesses building real‑estate applications.
 
-**Areas:** Company
+**Areas:** Company · RealEstate · API · Data · Valuation
 
 ## RealtyData on APIs.io
 
 Everything profiled for RealtyData is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/realtydataapi-com/](https://apis.io/providers/realtydataapi-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [RealtyData API](https://apis.io/apis/realtydataapi-com/realtydataapi-com-api/) — RealtyData API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-30); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (2)
+
+The data models the API reads and writes.
+
+- [GetV1PropertiesDetailResponse](https://apis.io/schemas/realtydataapi-com/realtydataapi-com-get-v1-properties-detail-response/)
+- [GetV1RedfinSearchResponse](https://apis.io/schemas/realtydataapi-com/realtydataapi-com-get-v1-redfin-search-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Realtydataapi Com Context](https://apis.io/jsonld/realtydataapi-com/realtydataapi-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [RealtyData API Rules](https://apis.io/rules/realtydataapi-com/realtydataapi-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [RealtyData Authentication](https://apis.io/security/realtydataapi-com/realtydataapi-com-authentication/)
+- [RealtyData Domain Security](https://apis.io/security/realtydataapi-com/realtydataapi-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [RealtyData Plans Pricing](https://apis.io/plans/realtydataapi-com/realtydataapi-com-plans-pricing/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://realtydataapi.com/)
+- [Documentation](https://realtydataapi.com/docs)
+- [API reference](https://realtydataapi.com/docs)
+- [Pricing](https://realtydataapi.com/pricing)
+- [Sign up](https://realtydataapi.com/signup)
+- [Terms of service](https://realtydataapi.com/terms)
+- [Privacy policy](https://realtydataapi.com/privacy)
+- [Status](https://realtydataapi.com/status)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/realtydataapi-com/](https://apis.io/providers/realtydataapi-com/).
+**Kin Score 53.7** — developing · rubric 0.45.0 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 85.0 |
+| Contract quality | 55.7 |
+| Contract governance | 79.1 |
+| Operational transparency | 14.3 |
+| Developer ergonomics | 37.2 |
+| Access clarity | 59.1 |
+
+**Agent readiness 37.5** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | flavored (partial credit) |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+
+**Regulatory alignment 19.8** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/realtydataapi-com/](https://apis.io/providers/realtydataapi-com/).
 
 ## How this profile is made
 
